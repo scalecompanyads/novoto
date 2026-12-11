@@ -114,7 +114,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   .sky.top{display:flex;flex-direction:column}
   .hero{position:relative;z-index:2;display:flex;flex-direction:column;align-items:center;text-align:center;width:100%;max-width:1100px;margin:0 auto;padding:clamp(16px,3vh,40px) 24px 56px}
   .hero-text{text-align:center}
-  .hero h1{font-size:clamp(40px,6vw,82px);line-height:1.04;max-width:980px;margin:0 auto}
+  .hero h1{font-size:clamp(36px,4.6vw,66px);line-height:1.06;max-width:1060px;margin:0 auto}
   .hero h1 mark{display:inline-block;background:#fff;color:var(--brand);line-height:.98;padding:.02em .16em .06em;margin:0 .03em 0 0;border-radius:.14em;white-space:nowrap;box-shadow:0 18px 40px -18px rgba(244,75,59,.8)}
   .hero .sub{font-family:var(--head);text-transform:uppercase;font-weight:500;font-size:clamp(18px,min(1.9vw,3.1vh),26px);line-height:1.15;color:var(--peach);margin-top:clamp(10px,2vh,18px);max-width:760px;margin-left:auto;margin-right:auto;text-wrap:balance}
   .hero p.lead{max-width:560px;margin-top:clamp(10px,2vh,18px);font-size:clamp(15px,2.1vh,17px);color:rgba(255,255,255,.86)}
@@ -143,17 +143,22 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   @keyframes pulse{0%,100%{box-shadow:0 0 0 10px rgba(244,75,59,.28),0 18px 40px -10px rgba(244,75,59,.9)}50%{box-shadow:0 0 0 18px rgba(244,75,59,.1),0 18px 40px -10px rgba(244,75,59,.9)}}
 
   /* Na mídia: carrossel 3D com as matérias */
-  .press{position:relative;padding-top:34px;border-bottom:1px solid var(--line)}
+  .press{position:relative;padding-top:34px}
   .press-k{display:block;text-align:center;font-size:11.5px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
   .press-k b{color:var(--brand)}
-  .press-strip{position:relative;overflow:hidden;height:196px;perspective:1800px;-webkit-mask:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+  .press-strip{position:relative;overflow:hidden;height:340px;perspective:1800px;-webkit-mask:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
   .press-track{position:absolute;inset:0;transform-style:preserve-3d}
-  .news{position:absolute;left:50%;top:50%;width:320px;height:148px;display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:18px;padding:16px 18px;box-shadow:0 16px 30px -24px rgba(10,18,38,.55);backface-visibility:hidden;will-change:transform;transition:border-color .25s,box-shadow .25s}
-  .news:hover,.news:focus-visible{border-color:rgba(244,75,59,.45);box-shadow:0 20px 36px -22px rgba(244,75,59,.6);outline:0}
+  .news{position:absolute;left:50%;top:50%;width:300px;height:300px;display:flex;flex-direction:column;background:#fff;border-radius:20px;padding:8px 8px 16px;box-shadow:0 18px 36px -22px rgba(10,18,38,.45),0 2px 6px -2px rgba(10,18,38,.08);backface-visibility:hidden;will-change:transform;transition:box-shadow .25s}
+  .news:hover,.news:focus-visible{box-shadow:0 24px 44px -20px rgba(244,75,59,.55),0 2px 6px -2px rgba(10,18,38,.08);outline:0}
+  .news .img{display:block;aspect-ratio:16/9;border-radius:14px;overflow:hidden;background:var(--card);flex:none}
+  .news .img img{width:100%;height:100%;object-fit:cover;transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+  .news:hover .img img{transform:scale(1.05)}
+  .news .top,.news .nt,.news .go{margin-left:10px;margin-right:10px}
+  .news .top{margin-top:14px}
   .news .top{display:flex;align-items:baseline;justify-content:space-between;gap:10px}
-  .news .o{font-family:var(--head);font-size:21px;font-weight:600;text-transform:uppercase;color:var(--navy);line-height:1}
+  .news .o{font-family:var(--head);font-size:19px;font-weight:600;text-transform:uppercase;color:var(--navy);line-height:1}
   .news .sec{font-size:10px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--mute);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-  .news .nt{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;margin-top:10px;font-size:14.5px;font-weight:600;line-height:1.38;color:var(--ink)}
+  .news .nt{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;margin-top:8px;font-size:14.5px;font-weight:600;line-height:1.38;color:var(--ink)}
   .news .go{margin-top:auto;display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:600;color:var(--brand-dark)}
   .news .go svg{width:13px;height:13px}
 
@@ -242,6 +247,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   .notif b{display:block;font-size:13.5px;font-weight:600;color:var(--navy-ink);line-height:1.3}
   .notif small{display:block;font-size:12px;color:var(--ink-2);margin-top:2px;line-height:1.35}
   .notif .app{position:absolute;top:-10px;right:12px;font-size:9.5px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;background:var(--navy-ink);color:#fff;padding:4px 8px;border-radius:6px}
+  .notif .app.brand{top:-13px;right:10px;width:30px;height:30px;padding:0;border-radius:10px;background:#fff;display:grid;place-items:center;box-shadow:0 6px 14px -6px rgba(10,18,38,.45),inset 0 0 0 1px rgba(10,18,38,.06)}
+  .notif .app.brand img{width:22px;height:22px}
   .cc-tag{position:absolute;z-index:1;left:12px;top:12px;font-size:11px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:#fff;padding:7px 12px;border-radius:999px;background:linear-gradient(180deg,rgba(255,255,255,.26),rgba(255,255,255,.1));border:1px solid rgba(255,255,255,.4);box-shadow:inset 0 1px 0 rgba(255,255,255,.45);-webkit-backdrop-filter:blur(12px) saturate(160%);backdrop-filter:blur(12px) saturate(160%)}
   .cc-media.alt .cc-tag{color:var(--brand-dark);border-color:rgba(244,75,59,.3);background:rgba(255,255,255,.6)}
   .cc-tag.bonus{background:var(--brand);border-color:rgba(255,255,255,.4)}
@@ -287,13 +294,32 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   .vs-foot svg{width:22px;height:22px;flex:none;color:var(--navy)}
   .vs-foot b{color:var(--navy);font-weight:600}
   .cards-row{grid-column:1 / -1;display:flex;flex-direction:row;padding:34px 36px;align-items:center;justify-content:space-between;gap:28px;flex-wrap:wrap}
-  .cardchips{display:flex;gap:10px;flex-wrap:wrap}
-  .cardchip{display:flex;flex-direction:column;justify-content:space-between;width:108px;height:76px;border-radius:12px;padding:10px 12px;font-size:12px;font-weight:600;color:#fff;box-shadow:inset 0 1px 0 rgba(255,255,255,.25),0 12px 24px -14px rgba(0,0,0,.8)}
-  .cardchip i{width:22px;height:16px;border-radius:4px;background:linear-gradient(135deg,#F3D77A,#B8860B)}
-  .cardchip.gold{background:linear-gradient(135deg,#D4AF37,#8C6D12)}
-  .cardchip.plat{background:linear-gradient(135deg,#A9B4CC,#5C6782)}
-  .cardchip.black{background:linear-gradient(135deg,#2B2F38,#0A0B0E)}
-  .cardchip.inf{background:linear-gradient(135deg,#213C6E,#0A1226)}
+  .cardchips{position:relative;width:520px;height:210px;flex:none}
+  .ccard{position:absolute;top:50%;left:50%;width:200px;aspect-ratio:1.586;margin:-63px 0 0 -100px;border-radius:13px;padding:13px 15px;color:#fff;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden;isolation:isolate;
+    box-shadow:inset 0 1px 0 rgba(255,255,255,.35),inset 0 0 0 1px rgba(255,255,255,.12),0 24px 40px -18px rgba(0,0,0,.85),0 6px 12px -6px rgba(0,0,0,.6);
+    transform:translateX(calc(var(--i) * 98px - 147px)) rotate(calc(var(--i) * 5deg - 7.5deg)) translateY(calc((var(--i) - 1.5) * (var(--i) - 1.5) * 6px));transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+  .ccard::before{content:"";position:absolute;inset:0;z-index:-1;opacity:.55;background:repeating-linear-gradient(115deg,rgba(255,255,255,.05) 0 1px,transparent 1px 3px)}
+  .ccard::after{content:"";position:absolute;inset:-40% -60%;z-index:-1;background:linear-gradient(105deg,transparent 40%,rgba(255,255,255,.28) 50%,transparent 60%);transform:translateX(-30%);transition:transform 1s cubic-bezier(.2,.7,.2,1)}
+  .cardchips:hover .ccard{transform:translateX(calc(var(--i) * 96px - 144px)) rotate(calc(var(--i) * 3deg - 4.5deg)) translateY(-4px)}
+  .cardchips:hover .ccard::after{transform:translateX(30%)}
+  .ccard .row1{display:flex;align-items:flex-start;justify-content:space-between}
+  .ccard .tier{font-size:9.5px;font-weight:600;letter-spacing:.22em;text-transform:uppercase;opacity:.92}
+  .ccard .nfc{width:16px;height:16px;opacity:.85}
+  .ccard .chip{width:30px;height:23px;border-radius:5px;background:linear-gradient(135deg,#F6E3A1,#C9A24B 45%,#E9D08A 70%,#A8832E);position:relative;box-shadow:inset 0 0 0 1px rgba(0,0,0,.18)}
+  .ccard .chip::before{content:"";position:absolute;inset:5px 0;border-top:1px solid rgba(0,0,0,.25);border-bottom:1px solid rgba(0,0,0,.25)}
+  .ccard .chip::after{content:"";position:absolute;inset:0 11px;border-left:1px solid rgba(0,0,0,.25);border-right:1px solid rgba(0,0,0,.25)}
+  .ccard .num{font-size:10.5px;letter-spacing:.18em;opacity:.8;font-variant-numeric:tabular-nums}
+  .ccard .row3{display:flex;align-items:flex-end;justify-content:space-between}
+  .ccard .name{font-family:var(--head);font-size:18px;font-weight:500;text-transform:uppercase;letter-spacing:.06em;line-height:1}
+  .ccard .rings{display:flex}
+  .ccard .rings i{width:20px;height:20px;border-radius:50%;border:1.5px solid rgba(255,255,255,.75)}
+  .ccard .rings i+i{margin-left:-8px}
+  .ccard.gold{background:radial-gradient(120% 90% at 0% 0%,#F7E1A0,transparent 55%),linear-gradient(135deg,#D8B45A 0%,#A97C24 45%,#7A5714 100%);color:#2B1E05}
+  .ccard.gold .rings i{border-color:rgba(43,30,5,.55)}
+  .ccard.plat{background:radial-gradient(120% 90% at 0% 0%,#F4F6FA,transparent 55%),linear-gradient(135deg,#C9D0DC 0%,#8E98AB 50%,#5E6879 100%);color:#1C2230}
+  .ccard.plat .rings i{border-color:rgba(28,34,48,.5)}
+  .ccard.black{background:radial-gradient(120% 90% at 0% 0%,rgba(255,255,255,.16),transparent 50%),linear-gradient(135deg,#2A2C31 0%,#111215 55%,#050506 100%)}
+  .ccard.inf{background:radial-gradient(90% 80% at 100% 100%,rgba(244,75,59,.35),transparent 60%),radial-gradient(120% 90% at 0% 0%,rgba(191,205,231,.3),transparent 55%),linear-gradient(135deg,#2B4A85 0%,#14254A 55%,#0A1226 100%)}
 
   /* Depoimentos */
   .testis{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:64px}
@@ -458,8 +484,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     .ring.r1{width:360px;right:-200px;top:-60px}
     .ring.r2{display:none}
     .press{padding-top:26px}
-    .press-strip{height:176px}
-    .news{width:270px;height:140px;padding:14px 16px}
+    .press-strip{height:320px}
+    .news{width:264px;height:284px}
     .bento{grid-template-columns:1fr}
     .b-sky,.b-wide{grid-column:auto}
     .b-sky{min-height:420px}
@@ -488,7 +514,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     .vs-row small{font-size:12px}
     .vs-media{min-height:320px}
     .cards-row{flex-direction:column;align-items:flex-start;padding:28px 24px}
-    .cardchip{width:calc(50% - 5px)}
+    .cardchips{width:100%;height:170px;transform:scale(.66);transform-origin:center}
     .t{display:flex}
     .stats{grid-template-columns:1fr}
     .stat+.stat{border-left:0;border-top:1px solid var(--line)}
@@ -591,11 +617,11 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <span class="press-k"><b>Na mídia</b> · a NOVOTO já saiu em</span>
   <div class="press-strip">
     <div class="press-track">
-      <a class="news" href="assets/img/globo-trecho.webp" target="_blank" rel="noopener"><span class="top"><span class="o">O Globo</span><span class="sec">Negócios &amp; Leilões</span></span><span class="nt">Tecnologia turbina a Black Friday 2026 · Economia pós-venda</span><span class="go">Ver trecho da matéria <svg aria-hidden="true"><use href="#i-arrow"/></svg></span></a>
-      <a class="news" href="https://vejario.abril.com.br/coluna/lu-lacerda/birkin-barco-e-jet-ski-cresce-registro-desses-bens-em-app/" target="_blank" rel="noopener"><span class="top"><span class="o">Veja Rio</span><span class="sec">Coluna Lu Lacerda</span></span><span class="nt">Birkin, barco e jet ski: cresce registro desses bens em app</span><span class="go">Ler matéria <svg aria-hidden="true"><use href="#i-arrow"/></svg></span></a>
-      <a class="news" href="https://canaltech.com.br/apps/app-guarda-notas-fiscais-e-te-avisa-quando-a-garantia-do-seu-celular-vai-acabar/" target="_blank" rel="noopener"><span class="top"><span class="o">Canaltech</span><span class="sec">Apps</span></span><span class="nt">App guarda notas fiscais e te avisa quando a garantia do seu celular vai acabar</span><span class="go">Ler matéria <svg aria-hidden="true"><use href="#i-arrow"/></svg></span></a>
-      <a class="news" href="https://www.panrotas.com.br/mercado/opiniao/2026/05/o-custo-invisivel-por-tras-dos-alugueis-de-curta-temporada-leia-no-artigo_228533.html" target="_blank" rel="noopener"><span class="top"><span class="o">Panrotas</span><span class="sec">Opinião</span></span><span class="nt">O custo invisível por trás dos aluguéis de curta temporada</span><span class="go">Ler matéria <svg aria-hidden="true"><use href="#i-arrow"/></svg></span></a>
-      <a class="news" href="https://canaltech.com.br/colunas/seu-celular-quebrou-e-agora/" target="_blank" rel="noopener"><span class="top"><span class="o">Canaltech</span><span class="sec">Colunas</span></span><span class="nt">Seu celular quebrou. E agora?</span><span class="go">Ler matéria <svg aria-hidden="true"><use href="#i-arrow"/></svg></span></a>
+      <a class="news" href="assets/img/globo-trecho.webp" target="_blank" rel="noopener"><span class="img"><img src="assets/img/news/oglobo.webp" alt="Trecho da matéria do jornal O Globo sobre a NOVOTO" width="640" height="360" loading="lazy"></span><span class="top"><span class="o">O Globo</span><span class="sec">Negócios &amp; Leilões</span></span><span class="nt">Tecnologia turbina a Black Friday 2026 · Economia pós-venda</span><span class="go">Ver trecho da matéria <svg aria-hidden="true"><use href="#i-arrow"/></svg></span></a>
+      <a class="news" href="https://vejario.abril.com.br/coluna/lu-lacerda/birkin-barco-e-jet-ski-cresce-registro-desses-bens-em-app/" target="_blank" rel="noopener"><span class="img"><img src="assets/img/news/vejario.webp" alt="Imagem da matéria da Veja Rio" width="640" height="360" loading="lazy"></span><span class="top"><span class="o">Veja Rio</span><span class="sec">Coluna Lu Lacerda</span></span><span class="nt">Birkin, barco e jet ski: cresce registro desses bens em app</span><span class="go">Ler matéria <svg aria-hidden="true"><use href="#i-arrow"/></svg></span></a>
+      <a class="news" href="https://canaltech.com.br/apps/app-guarda-notas-fiscais-e-te-avisa-quando-a-garantia-do-seu-celular-vai-acabar/" target="_blank" rel="noopener"><span class="img"><img src="assets/img/news/canaltech-app.webp" alt="Ícone do app NOVOTO em um celular" width="640" height="360" loading="lazy"></span><span class="top"><span class="o">Canaltech</span><span class="sec">Apps</span></span><span class="nt">App guarda notas fiscais e te avisa quando a garantia do seu celular vai acabar</span><span class="go">Ler matéria <svg aria-hidden="true"><use href="#i-arrow"/></svg></span></a>
+      <a class="news" href="https://www.panrotas.com.br/mercado/opiniao/2026/05/o-custo-invisivel-por-tras-dos-alugueis-de-curta-temporada-leia-no-artigo_228533.html" target="_blank" rel="noopener"><span class="img"><img src="assets/img/news/panrotas.webp" alt="Marcelo Gontijo, fundador da NOVOTO, no artigo da Panrotas" width="640" height="360" loading="lazy"></span><span class="top"><span class="o">Panrotas</span><span class="sec">Opinião</span></span><span class="nt">O custo invisível por trás dos aluguéis de curta temporada</span><span class="go">Ler matéria <svg aria-hidden="true"><use href="#i-arrow"/></svg></span></a>
+      <a class="news" href="https://canaltech.com.br/colunas/seu-celular-quebrou-e-agora/" target="_blank" rel="noopener"><span class="img"><img src="assets/img/news/canaltech-celular.webp" alt="Celular com a tela quebrada" width="640" height="360" loading="lazy"></span><span class="top"><span class="o">Canaltech</span><span class="sec">Colunas</span></span><span class="nt">Seu celular quebrou. E agora?</span><span class="go">Ler matéria <svg aria-hidden="true"><use href="#i-arrow"/></svg></span></a>
     </div>
   </div>
 </div>
@@ -686,7 +712,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <li class="cc">
           <figure class="cc-media" aria-hidden="true">
             <span class="cc-tag">Cartão</span>
-            <div class="notif"><span class="app">NOVOTO</span><span class="ni g"><svg><use href="#i-down"/></svg></span><div><b>O preço caiu R$ 700,10</b><small>PlayStation 5 · Seu cartão pode ter proteção de preço. Veja como pedir.</small></div></div>
+            <div class="notif"><span class="app brand"><img src="assets/favicon.png" alt="NOVOTO" width="22" height="22"></span><span class="ni g"><svg><use href="#i-down"/></svg></span><div><b>O preço caiu R$ 700,10</b><small>PlayStation 5 · Seu cartão pode ter proteção de preço. Veja como pedir.</small></div></div>
           </figure>
           <div class="cc-body">
             <span class="cc-n">01</span>
@@ -698,7 +724,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <li class="cc">
           <figure class="cc-media alt" aria-hidden="true">
             <span class="cc-tag">Cartão</span>
-            <div class="notif"><span class="app">NOVOTO</span><span class="ni"><svg><use href="#i-shield"/></svg></span><div><b>Garantia da TV acaba em 30 dias</b><small>Emita o certificado da garantia estendida.</small></div></div>
+            <div class="notif"><span class="app brand"><img src="assets/favicon.png" alt="NOVOTO" width="22" height="22"></span><span class="ni"><svg><use href="#i-shield"/></svg></span><div><b>Garantia da TV acaba em 30 dias</b><small>Emita o certificado da garantia estendida.</small></div></div>
           </figure>
           <div class="cc-body">
             <span class="cc-n">02</span>
@@ -710,7 +736,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <li class="cc">
           <figure class="cc-media" aria-hidden="true">
             <span class="cc-tag">Cartão</span>
-            <div class="notif"><span class="app">NOVOTO</span><span class="ni b"><svg><use href="#i-phone"/></svg></span><div><b>Celular roubado?</b><small>Abra o BO e confira a lista de documentos e o prazo para acionar.</small></div></div>
+            <div class="notif"><span class="app brand"><img src="assets/favicon.png" alt="NOVOTO" width="22" height="22"></span><span class="ni b"><svg><use href="#i-phone"/></svg></span><div><b>Celular roubado?</b><small>Abra o BO e confira a lista de documentos e o prazo para acionar.</small></div></div>
           </figure>
           <div class="cc-body">
             <span class="cc-n">03</span>
@@ -722,7 +748,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <li class="cc">
           <figure class="cc-media alt" aria-hidden="true">
             <span class="cc-tag bonus">Bônus · Seguro</span>
-            <div class="notif"><span class="app">NOVOTO</span><span class="ni"><svg><use href="#i-key"/></svg></span><div><b>Chaveiro previsto na apólice</b><small>Confira antes de pagar por fora.</small></div></div>
+            <div class="notif"><span class="app brand"><img src="assets/favicon.png" alt="NOVOTO" width="22" height="22"></span><span class="ni"><svg><use href="#i-key"/></svg></span><div><b>Chaveiro previsto na apólice</b><small>Confira antes de pagar por fora.</small></div></div>
           </figure>
           <div class="cc-body">
             <span class="cc-n">04</span>
@@ -734,7 +760,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <li class="cc">
           <figure class="cc-media" aria-hidden="true">
             <span class="cc-tag">App</span>
-            <div class="notif"><span class="app">NOVOTO</span><span class="ni g"><svg><use href="#i-receipt"/></svg></span><div><b>Nota fiscal salva</b><small>Fritadeira Air Fryer Oven 12L · Compra 06/01/2026</small></div></div>
+            <div class="notif"><span class="app brand"><img src="assets/favicon.png" alt="NOVOTO" width="22" height="22"></span><span class="ni g"><svg><use href="#i-receipt"/></svg></span><div><b>Nota fiscal salva</b><small>Fritadeira Air Fryer Oven 12L · Compra 06/01/2026</small></div></div>
           </figure>
           <div class="cc-body">
             <span class="cc-n">05</span>
@@ -791,10 +817,10 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <p>Proteção de preço aparece a partir dos cartões Gold. Garantia estendida e proteção contra roubo aparecem mais nos Black e Infinite. Os benefícios variam conforme o cartão e o emissor.</p>
           </div>
           <div class="cardchips" aria-hidden="true">
-            <span class="cardchip gold"><i></i>Gold</span>
-            <span class="cardchip plat"><i></i>Platinum</span>
-            <span class="cardchip black"><i></i>Black</span>
-            <span class="cardchip inf"><i></i>Infinite</span>
+            <span class="ccard gold" style="--i:0"><span class="row1"><span class="chip"></span><svg class="nfc" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M8.5 7.5a6 6 0 0 1 0 9M12 5a9.5 9.5 0 0 1 0 14M15.5 2.5a13 13 0 0 1 0 19"/></svg></span><span class="num">•••• •••• •••• 2041</span><span class="row3"><span class="name">Gold</span><span class="rings"><i></i><i></i></span></span></span>
+            <span class="ccard plat" style="--i:1"><span class="row1"><span class="chip"></span><svg class="nfc" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M8.5 7.5a6 6 0 0 1 0 9M12 5a9.5 9.5 0 0 1 0 14M15.5 2.5a13 13 0 0 1 0 19"/></svg></span><span class="num">•••• •••• •••• 7730</span><span class="row3"><span class="name">Platinum</span><span class="rings"><i></i><i></i></span></span></span>
+            <span class="ccard black" style="--i:2"><span class="row1"><span class="chip"></span><svg class="nfc" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M8.5 7.5a6 6 0 0 1 0 9M12 5a9.5 9.5 0 0 1 0 14M15.5 2.5a13 13 0 0 1 0 19"/></svg></span><span class="num">•••• •••• •••• 5512</span><span class="row3"><span class="name">Black</span><span class="rings"><i></i><i></i></span></span></span>
+            <span class="ccard inf" style="--i:3"><span class="row1"><span class="chip"></span><svg class="nfc" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M8.5 7.5a6 6 0 0 1 0 9M12 5a9.5 9.5 0 0 1 0 14M15.5 2.5a13 13 0 0 1 0 19"/></svg></span><span class="num">•••• •••• •••• 0918</span><span class="row3"><span class="name">Infinite</span><span class="rings"><i></i><i></i></span></span></span>
           </div>
         </div>
       </div>
@@ -1092,9 +1118,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     set();
   })();
 
-  // Na mídia: matérias girando num cilindro 3D (pausa ao passar o mouse).
+  // Na mídia: matérias girando num cilindro 3D.
   (function () {
-    var track = document.querySelector('.press-track'), paused = false;
+    var track = document.querySelector('.press-track');
     if (!track) return;
     var R = 1300, GAP = 22, SPEED = 38, MAX = 1.0;
     var base = Array.prototype.slice.call(track.children);
@@ -1126,13 +1152,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       }
     }
     function tick(t) {
-      if (last && !paused) offset += Math.min(t - last, 64) / 1000 * SPEED;
+      if (last) offset += Math.min(t - last, 64) / 1000 * SPEED;
       last = t; place(); requestAnimationFrame(tick);
     }
-    track.addEventListener('mouseenter', function () { paused = true; });
-    track.addEventListener('mouseleave', function () { paused = false; });
-    track.addEventListener('focusin', function () { paused = true; });
-    track.addEventListener('focusout', function () { paused = false; });
     (document.fonts ? document.fonts.ready : Promise.resolve()).then(function () {
       build(); if (!still) requestAnimationFrame(tick);
     });

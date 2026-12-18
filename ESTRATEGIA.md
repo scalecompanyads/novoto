@@ -66,3 +66,9 @@ O layout é o mesmo da LP da Instamarcas: hero em card arredondado, cards flutua
 5. **Mídia:** a página lista O Globo, Veja Rio, Canaltech e Panrotas (como no site). O briefing cita só os três primeiros. Confirmar o Panrotas.
 6. **WhatsApp:** usado o número do site (55 24 99954-4444). Confirmar.
 7. **Domínio e hospedagem:** definir onde a página vai ficar e subir a pasta `lp/` inteira.
+
+## Ajuste de copy (18/12/2026, pedido do Jeferson no WAR)
+
+Copy reescrita conforme o doc "AJUSTE | NOVOTO PREMIUM - AJUSTE DE PÁGINA DE VENDAS": hero novo (benefícios do cartão e do seguro), benefícios, como funciona, identificação, quebra de crença, depoimento do fundador, solução (6 cards), conheça a NOVOTO (4 telas), funcionamento (3 etapas), comparação sem/com NOVOTO, prova social (desde 2024), para quem é, oferta (12 meses) e garantia. FAQ ganhou "O que acontece com os meus dados?" (Microsoft for Startups/Azure). CTAs: "Quero descobrir essas vantagens", "Quero conhecer a NOVOTO" e "Quero assinar o NOVOTO PREMIUM", todos para o checkout.
+
+Pendência: a seção "Conheça a NOVOTO" usa a imagem das telas que já existia; para mostrar as 4 telas separadas, faltam os prints do app.

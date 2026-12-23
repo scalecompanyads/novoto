@@ -72,3 +72,9 @@ O layout é o mesmo da LP da Instamarcas: hero em card arredondado, cards flutua
 Copy reescrita conforme o doc "AJUSTE | NOVOTO PREMIUM - AJUSTE DE PÁGINA DE VENDAS": hero novo (benefícios do cartão e do seguro), benefícios, como funciona, identificação, quebra de crença, depoimento do fundador, solução (6 cards), conheça a NOVOTO (4 telas), funcionamento (3 etapas), comparação sem/com NOVOTO, prova social (desde 2024), para quem é, oferta (12 meses) e garantia. FAQ ganhou "O que acontece com os meus dados?" (Microsoft for Startups/Azure). CTAs: "Quero descobrir essas vantagens", "Quero conhecer a NOVOTO" e "Quero assinar o NOVOTO PREMIUM", todos para o checkout.
 
 Pendência: a seção "Conheça a NOVOTO" usa a imagem das telas que já existia; para mostrar as 4 telas separadas, faltam os prints do app.
+
+## Ajuste de copy (22/12/2026, pedido do Jeferson no WAR)
+
+Copy e estrutura conforme o doc "NOVOTO - AJUSTES - 22/12". A página caiu para 8 seções: hero com avisos, problema e desejo, como funciona, benefícios, prova social, oferta (com fundador e garantia), FAQ (mantido) e fechamento. CTA único: "Quero parar de perder dinheiro". Saíram: identificação, quebra de crença, solução, conheça a NOVOTO, comparação, para quem é e o bloco separado de garantia.
+
+Mantidos sem estar no doc: o vídeo (VSL) no hero e as matérias da mídia, agora dentro da prova social.

@@ -78,3 +78,5 @@ Pendência: a seção "Conheça a NOVOTO" usa a imagem das telas que já existia
 Copy e estrutura conforme o doc "NOVOTO - AJUSTES - 22/12". A página caiu para 8 seções: hero com avisos, problema e desejo, como funciona, benefícios, prova social, oferta (com fundador e garantia), FAQ (mantido) e fechamento. CTA único: "Quero parar de perder dinheiro". Saíram: identificação, quebra de crença, solução, conheça a NOVOTO, comparação, para quem é e o bloco separado de garantia.
 
 Mantidos sem estar no doc: o vídeo (VSL) no hero e as matérias da mídia, agora dentro da prova social.
+
+Imagens dos cards de problema: Magnific/Freepik, itens 34587878 (TV), 14707638 (celular) e 13486762 (chaveiro), baixados pela conta do Paulo. Versões de 626 px.

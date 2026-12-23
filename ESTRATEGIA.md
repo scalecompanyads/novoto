@@ -80,3 +80,10 @@ Copy e estrutura conforme o doc "NOVOTO - AJUSTES - 22/12". A página caiu para 
 Mantidos sem estar no doc: o vídeo (VSL) no hero e as matérias da mídia, agora dentro da prova social.
 
 Imagens dos cards de problema: Magnific/Freepik, itens 34587878 (TV), 14707638 (celular) e 13486762 (chaveiro), baixados pela conta do Paulo. Versões de 626 px.
+
+## Ajuste de copy (23/12/2026, pedido do Jeferson no WAR)
+
+- Hero com headline e subheadline novas (cartão ou seguro).
+- Problema: mais dois cards (ar-condicionado e geladeira/fogão/máquina de lavar).
+- Nova dobra "Seguro residencial" depois dos benefícios, com fotos dos eletrodomésticos e CTA próprio "Quero descobrir o que meu seguro cobre" (checkout, `cta_posicao: seguro-residencial`).
+- Imagens: Magnific/Freepik, itens 28871520, 29242929, 13377207, 29242942 e 19002692.

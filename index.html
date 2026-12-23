@@ -4,11 +4,11 @@
 <meta charset="UTF-8">
 <script>document.documentElement.classList.add('js')</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>NOVOTO Premium | Aproveite o que o seu cartão oferece depois da compra</title>
-<meta name="description" content="O preço caiu, a garantia está vencendo ou o seguro já cobre o serviço? A NOVOTO acompanha suas compras e avisa antes do prazo acabar. R$ 8,08/mês no plano anual, com 7 dias de garantia.">
+<title>NOVOTO Premium | O que o seu cartão e o seu seguro já cobrem</title>
+<meta name="description" content="A NOVOTO identifica os benefícios do seu cartão e dos seus seguros e te avisa quando você pode economizar. R$ 8,08/mês no plano anual, com 7 dias de garantia.">
 <meta name="theme-color" content="#0A1226">
-<meta property="og:title" content="Aproveite o que o seu cartão de crédito oferece depois da compra">
-<meta property="og:description" content="A NOVOTO acompanha suas compras e avisa antes do prazo acabar.">
+<meta property="og:title" content="Você pode estar pagando por coisas que seu cartão ou seguro já cobrem.">
+<meta property="og:description" content="A NOVOTO identifica os benefícios do seu cartão e dos seus seguros e te avisa quando você pode economizar.">
 <meta property="og:type" content="website">
 <meta property="og:image" content="assets/img/og-image.png">
 <link rel="icon" type="image/png" href="assets/favicon.png">
@@ -527,6 +527,50 @@ fbq('track','PageView');
     .float-cta .btn{white-space:normal;line-height:1.25;text-align:left;font-size:13px;padding-left:18px;gap:8px;width:186px;flex:none;justify-content:space-between}
     .float-cta .btn .dot{width:34px;height:34px}
   }
+
+  /* ===== hero, dores da casa e seguro residencial (23/12/2026) ===== */
+  .hero h1{font-size:clamp(34px,4.2vw,60px)}
+  @media (min-width:961px){
+    .lost{grid-template-columns:repeat(6,1fr)}
+    .lost li{grid-column:span 2}
+    .lost .wide{grid-column:span 3}
+    .lost .wide .pic{height:270px;object-position:50% 35%}
+  }
+  #seguro-residencial{padding-inline:10px}
+  .casa{border-radius:28px;background:var(--brand-soft);padding:92px 0 84px}
+  .casa-top{display:grid;grid-template-columns:1.35fr .65fr;gap:28px 64px;align-items:end}
+  .casa-top h2{color:var(--navy)}.casa-top h2 .g{color:var(--brand-dark)}
+  .casa-top p{font-size:18px;color:#5B3A36;text-wrap:pretty}
+  .casa-top p strong{font-weight:600;color:var(--navy)}
+  .casa-fotos,.casa-mais{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  .casa-fotos{margin-top:48px}
+  .casa-fotos li{position:relative;overflow:hidden;border-radius:26px;height:400px;display:flex;align-items:flex-end;padding:26px;background:var(--navy-ink)}
+  .casa-fotos img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+  .casa-fotos li:nth-child(1) img{object-position:62% 50%}.casa-fotos li:nth-child(2) img{object-position:46% 50%}
+  .casa-fotos li::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,18,38,0) 42%,rgba(10,18,38,.9) 92%)}
+  .casa-fotos h3{position:relative;z-index:1;font-family:var(--head);font-weight:500;text-transform:uppercase;font-size:clamp(23px,2.1vw,29px);line-height:1.24;color:#fff;text-wrap:balance}
+  .casa-mais{margin-top:16px}
+  .casa-mais li{display:flex;align-items:center;gap:16px;background:#fff;border-radius:20px;padding:18px 20px;font-size:17px;font-weight:500;line-height:1.35;color:var(--navy)}
+  .casa-mais .ico{width:46px;height:46px;border-radius:13px;background:var(--brand-soft);color:var(--brand-dark);display:grid;place-items:center;flex:none}
+  .casa-mais .ico svg{width:21px;height:21px}
+  .casa-fim{display:grid;grid-template-columns:1fr auto;gap:28px 56px;align-items:center;margin-top:40px}
+  .casa-fim p{font-size:18px;line-height:1.6;color:#5B3A36;max-width:640px;text-wrap:pretty}
+  .casa-fim p strong{font-weight:600;color:var(--navy)}
+  @media (max-width:960px){
+    .casa{padding:68px 0 60px}
+    .casa-top,.casa-fim{grid-template-columns:1fr}.casa-top{gap:16px}
+    .casa-fotos{margin-top:32px}.casa-fotos li{height:300px;padding:20px}
+    .casa-fim .btn{justify-self:start}
+  }
+  @media (max-width:640px){
+    .hero h1{font-size:clamp(31px,8.900vw,40px)}
+    .casa{border-radius:24px;padding:56px 0 48px}
+    .casa-fotos,.casa-mais{grid-template-columns:1fr;gap:12px}
+    .casa-fotos li{height:220px}.casa-mais{margin-top:12px}
+    .casa-mais li{padding:14px 16px;font-size:16px}
+    .casa-top p,.casa-fim p{font-size:16.5px}
+    .casa-fim .btn{width:100%;justify-content:space-between;white-space:normal;text-align:left;line-height:1.25}
+  }
 </style>
 </head>
 <body>
@@ -551,6 +595,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <symbol id="i-list" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6h11M9 12h11M9 18h11"/><path d="M4 6l1 1 2-2M4 12l1 1 2-2M4 18l1 1 2-2"/></g></symbol>
   <symbol id="i-tv" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="13" rx="2"/><path d="M8 21h8"/></g></symbol>
   <symbol id="i-phone" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M11 18h2"/></g></symbol>
+  <symbol id="i-drop" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 3s6.500 6.800 6.500 11.500a6.500 6.500 0 0 1-13 0C5.500 9.800 12 3 12 3zM9 15a3 3 0 0 0 3 3"/></symbol>
   <symbol id="i-key" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="7.5" cy="15.5" r="4.5"/><path d="M10.7 12.3L21 2M16 7l3 3M18.5 4.5l2 2"/></g></symbol>
   <symbol id="i-car" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 17H3v-5l2-5h14l2 5v5h-2"/><path d="M3 12h18"/><circle cx="7.5" cy="17" r="2"/><circle cx="16.5" cy="17" r="2"/></g></symbol>
   <symbol id="i-receipt" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 2v20l3-2 2 2 2-2 2 2 2-2 3 2V2l-3 2-2-2-2 2-2-2-2 2z"/><path d="M9 9h6M9 13h6"/></g></symbol>
@@ -583,8 +628,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <header class="hero">
       <div class="hero-text">
         <span class="seal"><span class="seal-ic"><svg aria-hidden="true"><use href="#i-card"/></svg></span>Para quem usa cartão Visa ou Mastercard</span>
-        <h1>Aproveite o que o seu <mark>cartão de crédito</mark> oferece depois da compra</h1>
-        <p class="sub2">O preço caiu, a garantia está vencendo, ou o seu seguro já cobre aquele chaveiro que você pagou do bolso. A NOVOTO <strong>acompanha suas compras e avisa antes do prazo acabar.</strong></p>
+        <h1>Você pode estar pagando por coisas que seu <mark>cartão ou seguro</mark> já&nbsp;cobrem.</h1>
+        <p class="sub2">Da queda de preço de um produto ao conserto da sua geladeira, a NOVOTO <strong>identifica os benefícios do seu cartão e dos seus seguros</strong> e te avisa quando você pode&nbsp;economizar.</p>
       </div>
       <div class="hero-ctas">
         <a class="btn btn-white js-buy" href="#oferta" data-cta="hero">Quero parar de perder dinheiro <span class="dot"><svg aria-hidden="true"><use href="#i-arrow"/></svg></span></a>
@@ -621,6 +666,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <li class="reveal"><img class="pic" src="assets/img/problema-tv.webp" alt="Homem diante de uma TV que não liga" width="622" height="413" loading="lazy"><p>Aquela TV que deu defeito um mês depois da garantia.</p></li>
         <li class="reveal"><img class="pic" src="assets/img/problema-celular.webp" alt="Homem surpreso olhando o celular" width="622" height="413" loading="lazy"><p>O celular que baixou de preço na semana seguinte.</p></li>
         <li class="reveal"><img class="pic" src="assets/img/problema-chaveiro.webp" alt="Chaveiro consertando a fechadura de uma porta" width="622" height="413" loading="lazy"><p>O chaveiro que você pagou do bolso, sendo que estava no seu seguro.</p></li>
+        <li class="wide reveal"><img class="pic" src="assets/img/problema-ar-condicionado.webp" alt="Mulher se abanando com um leque por causa do calor em casa" width="624" height="415" loading="lazy"><p>O ar-condicionado que parou de funcionar no calor e você precisou pagar pelo&nbsp;conserto.</p></li>
+        <li class="wide reveal"><img class="pic" src="assets/img/problema-geladeira.webp" alt="Técnico afastando uma geladeira para verificar o defeito" width="624" height="415" loading="lazy"><p>A geladeira, o fogão ou a máquina de lavar que apresentaram defeito e você nem sabia que o seu seguro poderia cobrir o&nbsp;reparo.</p></li>
       </ul>
       <div class="b b-dark turn reveal">
         <h3>Não é falta de benefício. <span>É que ninguém te avisa na hora certa.</span></h3>
@@ -677,7 +724,33 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </div>
   </section>
 
-  <!-- 5. PROVA SOCIAL -->
+  <!-- 5. SEGURO RESIDENCIAL -->
+  <section id="seguro-residencial">
+    <div class="casa">
+      <div class="wrap">
+        <div class="casa-top">
+          <h2>Antes de pagar pelo conserto, <span class="g">confira se o seu seguro já&nbsp;cobre.</span></h2>
+          <p>Dependendo da sua apólice, o seu seguro residencial <strong>pode incluir serviços&nbsp;como:</strong></p>
+        </div>
+        <ul class="casa-fotos">
+          <li class="reveal"><img src="assets/img/seguro-ar-condicionado.webp" alt="Técnico consertando um ar-condicionado" width="624" height="415" loading="lazy"><h3>Conserto de ar-condicionado</h3></li>
+          <li class="reveal"><img src="assets/img/seguro-geladeira-fogao.webp" alt="Técnico avaliando a geladeira ao lado do fogão em uma cozinha" width="624" height="415" loading="lazy"><h3>Reparo de geladeira e&nbsp;fogão</h3></li>
+          <li class="reveal"><img src="assets/img/seguro-maquina-lavar.webp" alt="Máquina de lavar em uma lavanderia" width="624" height="415" loading="lazy"><h3>Conserto de máquina de&nbsp;lavar</h3></li>
+        </ul>
+        <ul class="casa-mais">
+          <li class="reveal"><span class="ico"><svg aria-hidden="true"><use href="#i-key"/></svg></span>Serviços de&nbsp;chaveiro</li>
+          <li class="reveal"><span class="ico"><svg aria-hidden="true"><use href="#i-wrench"/></svg></span>Reparos elétricos e&nbsp;hidráulicos</li>
+          <li class="reveal"><span class="ico"><svg aria-hidden="true"><use href="#i-drop"/></svg></span>Limpeza de caixa-d’água</li>
+        </ul>
+        <div class="casa-fim reveal">
+          <p>Com a NOVOTO, <strong>você envia sua apólice</strong> e a inteligência artificial mostra quais serviços estão disponíveis, os limites de cobertura e como solicitar cada&nbsp;atendimento.</p>
+          <a class="btn btn-brand js-buy" href="#oferta" data-cta="seguro-residencial">Quero descobrir o que meu seguro cobre <span class="dot"><svg aria-hidden="true"><use href="#i-arrow"/></svg></span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. PROVA SOCIAL -->
   <section id="depoimentos">
     <div class="wrap center">
       <h2 class="statement">Histórias de quem foi avisado <span class="g">na hora certa</span></h2>
@@ -720,7 +793,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </div>
   </section>
 
-  <!-- 6. OFERTA -->
+  <!-- 7. OFERTA -->
   <section id="oferta">
     <div class="offer-shell">
       <div class="offer">
@@ -766,7 +839,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </div>
   </section>
 
-  <!-- 7. FAQ -->
+  <!-- 8. FAQ -->
   <section id="duvidas">
     <div class="wrap center">
       <span class="label">Dúvidas frequentes</span>
@@ -822,7 +895,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </div>
   </section>
 
-  <!-- 8. FECHAMENTO -->
+  <!-- 9. FECHAMENTO -->
   <section class="final">
     <div class="sky">
       <div class="grid-bg" aria-hidden="true"></div>

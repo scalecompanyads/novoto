@@ -478,7 +478,16 @@ fbq('track','PageView');
   .g7 p{font-size:15px;line-height:1.55;color:#E4E8F2}
   .g7 p b{color:#fff;font-weight:600}
   .g7 a{text-decoration:underline;text-underline-offset:3px}
+  /* Oswald em caixa alta: espaço para os acentos não encostarem na linha de cima */
+  h1,h2,.statement{line-height:1.2}
+  .b h3,.turn h3,.step h3,.steps.three h3,.b-sky .inner h3,.foot-brand p{line-height:1.24}
+  .hero h1{line-height:1.26}
+  .hero h1 mark{line-height:1.2;padding:.03em .16em .07em;margin:.06em 0}
+  .hero p strong,.turn p strong,.how p strong,.b-dark p strong,.offer .lead strong,.founder p strong{font-weight:600;color:#fff}
+  .b-gray p strong,.b-sky .inner p strong{font-weight:600;color:var(--navy)}
+  .b-soft p strong{font-weight:600;color:var(--brand-dark)}
   .eq{margin-top:10px}.eq b{font-size:17px}
+  .float-cta .ft i{font-style:normal}
   .notif .ni.bl{background:var(--blue-soft);color:var(--navy)}
   section{padding-top:100px}
   .how{padding-top:96px}
@@ -507,7 +516,10 @@ fbq('track','PageView');
     .bento.four .b-sky{min-height:460px}
     .g7{align-items:flex-start;padding:16px}
     .g7 .seal7{width:60px;height:60px}.g7 .seal7 b{font-size:26px}
-    .float-cta .btn{white-space:normal;line-height:1.2;text-align:left}
+    .float-cta{padding-left:18px}
+    .float-cta .ft i{display:none}
+    .float-cta .btn{white-space:normal;line-height:1.25;text-align:left;font-size:13px;padding-left:18px;gap:8px;width:186px;flex:none;justify-content:space-between}
+    .float-cta .btn .dot{width:34px;height:34px}
   }
 </style>
 </head>
@@ -566,7 +578,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <div class="hero-text">
         <span class="seal"><span class="seal-ic"><svg aria-hidden="true"><use href="#i-card"/></svg></span>Para quem usa cartão Visa ou Mastercard</span>
         <h1>Aproveite o que o seu <mark>cartão de crédito</mark> oferece depois da compra</h1>
-        <p class="sub2">O preço caiu, a garantia está vencendo, ou o seu seguro já cobre aquele chaveiro que você pagou do bolso. A NOVOTO acompanha suas compras e avisa antes do prazo acabar.</p>
+        <p class="sub2">O preço caiu, a garantia está vencendo, ou o seu seguro já cobre aquele chaveiro que você pagou do bolso. A NOVOTO <strong>acompanha suas compras e avisa antes do prazo acabar.</strong></p>
       </div>
       <div class="hero-ctas">
         <a class="btn btn-white js-buy" href="#oferta" data-cta="hero">Quero parar de perder dinheiro <span class="dot"><svg aria-hidden="true"><use href="#i-arrow"/></svg></span></a>
@@ -606,7 +618,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       </ul>
       <div class="b b-dark turn reveal">
         <h3>Não é falta de benefício. <span>É que ninguém te avisa na hora certa.</span></h3>
-        <p>Agora imagina o contrário: o preço cai e o aviso chega antes do prazo. A garantia tá acabando e você já sabe, sem precisar lembrar. O seguro cobre aquele serviço e você descobre isso antes de pagar do bolso de novo.</p>
+        <p>Agora imagina o contrário: o preço cai e <strong>o aviso chega antes do prazo.</strong> A garantia tá acabando e <strong>você já sabe, sem precisar lembrar.</strong> O seguro cobre aquele serviço e você descobre isso <strong>antes de pagar do bolso de novo.</strong></p>
       </div>
     </div>
   </section>
@@ -617,11 +629,11 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <div class="how">
        <div class="wrap">
         <h2 class="statement">Comprou, fotografou, <span class="g">segue a sua vida.</span></h2>
-        <p class="lead-c">O site do cartão explica a regra. Mas ele não sabe o que você comprou e não avisa quando o prazo está acabando. A NOVOTO faz esse acompanhamento por você.</p>
+        <p class="lead-c">O site do cartão explica a regra. Mas ele <strong>não sabe o que você comprou</strong> e não avisa quando o prazo está acabando. <strong>A NOVOTO faz esse acompanhamento por você.</strong></p>
         <ol class="steps three">
-          <li class="step reveal"><span class="ic"><svg aria-hidden="true"><use href="#i-camera"/></svg></span><div class="sb"><h3>Fotografe a nota e marque o cartão</h3><p>A inteligência artificial lê os dados e organiza os prazos. Não pedimos o número do cartão, só qual ele é.</p></div></li>
-          <li class="step reveal"><span class="ic"><svg aria-hidden="true"><use href="#i-doc"/></svg></span><div class="sb"><h3>Tem seguro? Envie a apólice</h3><p>Ela vira uma lista simples: o que está previsto, a franquia de cada item e o caminho para solicitar.</p></div></li>
-          <li class="step reveal"><span class="ic"><svg aria-hidden="true"><use href="#i-bell"/></svg></span><div class="sb"><h3>Receba o aviso na hora certa</h3><p>Lembretes mensais no app e no WhatsApp. Se o preço cair ou um prazo estiver perto do fim, você fica sabendo.</p></div></li>
+          <li class="step reveal"><span class="ic"><svg aria-hidden="true"><use href="#i-camera"/></svg></span><div class="sb"><h3>Fotografe a nota e marque o cartão</h3><p>A inteligência artificial lê os dados e organiza os prazos. <strong>Não pedimos o número do cartão</strong>, só qual ele é.</p></div></li>
+          <li class="step reveal"><span class="ic"><svg aria-hidden="true"><use href="#i-doc"/></svg></span><div class="sb"><h3>Tem seguro? Envie a apólice</h3><p>Ela vira uma <strong>lista simples</strong>: o que está previsto, a franquia de cada item e o caminho para solicitar.</p></div></li>
+          <li class="step reveal"><span class="ic"><svg aria-hidden="true"><use href="#i-bell"/></svg></span><div class="sb"><h3>Receba o aviso na hora certa</h3><p>Lembretes mensais no app e no WhatsApp. Se o preço cair ou um prazo estiver perto do fim, <strong>você fica sabendo.</strong></p></div></li>
         </ol>
        </div>
       </div>
@@ -636,23 +648,23 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <img class="print" src="assets/img/hero-celulares.webp" alt="Telas do app NOVOTO" width="1186" height="1162" loading="lazy">
           <div class="inner">
             <h3>Preço caiu? Peça a diferença de volta</h3>
-            <p>O preço da sua compra é monitorado. Se cair, chega o aviso com o caminho para pedir a diferença.</p>
+            <p>O preço da sua compra é monitorado. Se cair, <strong>chega o aviso com o caminho</strong> para pedir a diferença.</p>
           </div>
         </div>
         <div class="b b-gray reveal">
           <span class="ico"><svg aria-hidden="true"><use href="#i-shield"/></svg></span>
           <h3>Mais tempo de garantia sem pagar nada a mais</h3>
-          <p>Lembrete para emitir o certificado antes de a garantia de fábrica terminar.</p>
+          <p>Lembrete para emitir o certificado <strong>antes de a garantia de fábrica terminar.</strong></p>
         </div>
         <div class="b b-soft reveal">
           <span class="ico"><svg aria-hidden="true"><use href="#i-phone"/></svg></span>
           <h3>Celular roubado? Você sabe exatamente o que fazer</h3>
-          <p>A lista do que é exigido e os prazos na sua mão, antes do susto.</p>
+          <p>A lista do que é exigido e <strong>os prazos na sua mão</strong>, antes do susto.</p>
         </div>
         <div class="b b-dark b-two reveal">
           <span class="ico"><svg aria-hidden="true"><use href="#i-home"/></svg></span>
           <h3>Pare de pagar por fora o que o seu seguro já cobre</h3>
-          <p>Chaveiro, ar-condicionado, desentupimento: confira se já está previsto na sua apólice.</p>
+          <p>Chaveiro, ar-condicionado, desentupimento: confira se <strong>já está previsto na sua apólice.</strong></p>
         </div>
       </div>
       <p class="note">Os benefícios variam conforme o cartão, o emissor e a seguradora. A aprovação de cada pedido depende das regras de cada instituição.</p>
@@ -710,11 +722,11 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <div class="wrap offer-grid">
           <div>
             <h2>Quanto você ainda vai perder <span class="g">por falta de um aviso?</span></h2>
-            <p class="lead">O preço caiu e você não pediu a diferença. A garantia venceu e você pagou o conserto. O seguro cobria o chaveiro e você não sabia. Uma só dessas perdas pode custar mais que R$ 96,90, o valor de um ano de NOVOTO.</p>
+            <p class="lead">O preço caiu e você não pediu a diferença. A garantia venceu e você pagou o conserto. O seguro cobria o chaveiro e você não sabia. Uma só dessas perdas <strong>pode custar mais que R$ 96,90</strong>, o valor de um ano de NOVOTO.</p>
             <figure class="founder">
               <img src="assets/img/avatar-marcelo.webp" alt="Marcelo Gontijo" width="192" height="192" loading="lazy">
               <figcaption>
-                <p>“Na mudança de São Paulo para o Rio, o fogão deu defeito. Ainda estava na garantia, mas eu não sabia onde estava a nota fiscal. Paguei R$ 500 pelo conserto. Foi assim que nasceu a NOVOTO.”</p>
+                <p>“Na mudança de São Paulo para o Rio, o fogão deu defeito. Ainda estava na garantia, mas eu não sabia onde estava a nota fiscal. <strong>Paguei R$ 500 pelo conserto.</strong> Foi assim que nasceu a NOVOTO.”</p>
                 <cite>Marcelo Gontijo, fundador</cite>
               </figcaption>
             </figure>
@@ -875,7 +887,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
 <!-- Botão flutuante -->
 <div class="float-cta" id="float-cta">
-  <span class="ft"><b>R$ 8,08/mês</b><span>Plano anual · 7 dias de garantia</span></span>
+  <span class="ft"><b>R$ 8,08/mês</b><span><i>Plano anual, </i>7 dias de garantia</span></span>
   <a class="btn btn-brand js-buy" href="#" data-cta="flutuante" tabindex="-1">Quero parar de perder dinheiro <span class="dot"><svg aria-hidden="true"><use href="#i-arrow"/></svg></span></a>
 </div>
 

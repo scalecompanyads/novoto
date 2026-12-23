@@ -503,6 +503,12 @@ fbq('track','PageView');
     .alerts{grid-template-columns:1fr;margin-top:20px;gap:18px;max-width:440px}
   }
   @media (max-width:640px){
+    /* VSL em formato de celular (9:16): o player 16:9 fica mais largo que a moldura e só a parte vertical do centro aparece */
+    .vsl{width:min(310px,82vw);aspect-ratio:9/16;border-radius:26px}
+    .vsl #yt,.vsl iframe{inset:auto;top:50%;left:50%;width:316.05%;height:100%;max-width:none;transform:translate(-50%,-50%) scale(1.01)}
+    .vsl .poster{transform:scale(1.015)}
+    .vsl-ov{justify-content:flex-end;padding-bottom:30px;box-sizing:border-box;width:100%;height:100%}
+    .vsl-ov .play{width:72px;height:72px}
     .lost{gap:12px;margin-top:36px}
     .lost li{grid-template-columns:124px 1fr;border-radius:20px;padding:8px}
     .lost .pic{height:100px;border-radius:14px}

@@ -48,7 +48,7 @@ O layout é o mesmo da LP da Instamarcas: hero em card arredondado, cards flutua
 - **Anéis:** o símbolo da marca (anel coral e azul) vira elemento decorativo em CSS.
 - **Imagens da NOVOTO:** telas do app, avatares, mascote (na garantia) e logo.
 - **VSL:** começa rodando mudo em loop. No clique, recomeça do início com som. "Ative o som" fica em cima do player.
-- **Celular:** texto, botão e vídeo empilhados; botão flutuante em barra fixa.
+- **Celular:** texto, botão e vídeo empilhados; vídeo em formato vertical (9:16), mostrando só o centro do player; botão flutuante em barra fixa.
 
 ## 5. Pontos técnicos, integrações e pendências
 
